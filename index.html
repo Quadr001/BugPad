@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BugPad: hatch, trade, graduate</title>
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <meta name="description" content="Create, buy, sell and graduate bonding-curve tokens on GIWA Sepolia with the Ammora SDK. Preview-first: nothing is signed until you confirm." />
+    <script>
+      // The Ammora SDK is browser-safe, but guard against any stray process.env read.
+      window.process = window.process || { env: {} };
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

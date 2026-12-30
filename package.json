@@ -1,0 +1,24 @@
+{
+  "name": "bugpad",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "BugPad — a token launchpad for GIWA Sepolia (chain 91342) built on the Ammora TypeScript SDK.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@ammora-protocol/math": "0.3.0",
+    "@ammora-protocol/sdk": "0.4.4",
+    "viem": "2.55.18"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vite": "^5.4.21",
+    "vitest": "^2.1.9"
+  }
+}
